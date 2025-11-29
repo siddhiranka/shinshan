@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #000;
+}
+html,body{
+    height:100%;
+    width: 100%;
+}
+#rect{
+    height: 60vh;
+    width: 50vh;
+    background: #fff;
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#rect img{
+      height: 60vh;
+    width: 50vh;
+    object-fit: cover;
+}
